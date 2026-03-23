@@ -1,0 +1,13 @@
+# /robots.txt
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /assets/uploads/
+Disallow: /logs/
+Disallow: /app/
+
+# Sitemap
+Sitemap: https://bookswap.example.com/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 1
